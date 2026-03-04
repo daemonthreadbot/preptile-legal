@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Preptile</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #0a0a0a;
+      color: #e4e4e7;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: #fafafa;
+    }
+    .subtitle {
+      color: #a1a1aa;
+      font-size: 0.95rem;
+      margin-bottom: 48px;
+    }
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: #fafafa;
+      margin-top: 40px;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #27272a;
+    }
+    p { margin-bottom: 16px; }
+    ul {
+      margin: 0 0 16px 24px;
+      padding: 0;
+    }
+    li { margin-bottom: 8px; }
+    a { color: #60a5fa; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    strong { color: #fafafa; font-weight: 600; }
+    .highlight {
+      background: #18181b;
+      border: 1px solid #27272a;
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin: 16px 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid #27272a;
+      font-size: 0.95rem;
+    }
+    th {
+      color: #a1a1aa;
+      font-weight: 500;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    footer {
+      margin-top: 60px;
+      padding-top: 24px;
+      border-top: 1px solid #27272a;
+      color: #71717a;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">Preptile — Coding Interview Prep App &middot; Effective March 1, 2026</p>
+
+    <p>This privacy policy explains what data Preptile collects, how it's used, and your rights. I've written it in plain English because you shouldn't need a law degree to understand a privacy policy.</p>
+    <p>Preptile is developed and operated by an individual developer based in India. It is available on iOS and Android.</p>
+
+    <div class="highlight">
+      <strong>The short version:</strong> Preptile collects minimal anonymous analytics to improve the app. Your quiz progress and study data stay on your device. We don't collect your name, email, phone number, or any personal information. No account is required.
+    </div>
+
+    <!-- 1 -->
+    <h2>1. Information We Collect</h2>
+
+    <h3 style="color:#d4d4d8; font-size:1.05rem; margin:20px 0 10px;">1.1 Anonymous Analytics</h3>
+    <p>We use <a href="https://posthog.com" target="_blank" rel="noopener">PostHog</a> to collect anonymous usage analytics. This includes events such as:</p>
+    <ul>
+      <li>Which features you use (e.g. quiz started, question answered, interview recorded)</li>
+      <li>Session duration and frequency</li>
+      <li>App version and general device information (OS version, screen size)</li>
+    </ul>
+    <p>A <strong>random UUID</strong> is generated on your device to distinguish unique sessions. This ID is not linked to your real identity, name, email, or any account. <strong>No personally identifiable information (PII) is sent to PostHog.</strong></p>
+
+    <h3 style="color:#d4d4d8; font-size:1.05rem; margin:20px 0 10px;">1.2 Interview Recordings</h3>
+    <p>When you use the mock interview feature, your audio recording is sent to our server for transcription (using OpenAI Whisper) and AI-based scoring. <strong>Recordings are processed in real time and discarded immediately after processing.</strong> We do not store your interview recordings permanently.</p>
+
+    <h3 style="color:#d4d4d8; font-size:1.05rem; margin:20px 0 10px;">1.3 Subscription Data</h3>
+    <p>Subscriptions are managed entirely by Apple (App Store) and Google (Play Store) through <a href="https://www.revenuecat.com" target="_blank" rel="noopener">RevenueCat</a>. We receive information about your subscription status (active, expired, etc.) but <strong>we do not receive or store your payment details</strong> — those are handled by Apple and Google.</p>
+
+    <h3 style="color:#d4d4d8; font-size:1.05rem; margin:20px 0 10px;">1.4 Data Stored Locally on Your Device</h3>
+    <p>All of the following data is stored <strong>locally on your device only</strong> using AsyncStorage. It is never sent to any server:</p>
+    <ul>
+      <li>Quiz progress and scores</li>
+      <li>Spaced repetition (SRS) scheduling data</li>
+      <li>Practice statistics and streaks</li>
+      <li>App preferences and settings</li>
+    </ul>
+
+    <!-- 2 -->
+    <h2>2. Information We Do NOT Collect</h2>
+    <p>Preptile does <strong>not</strong> collect any of the following:</p>
+    <ul>
+      <li>Real name or username</li>
+      <li>Email address</li>
+      <li>Phone number</li>
+      <li>Precise or coarse location</li>
+      <li>Contacts or address book</li>
+      <li>Photos, camera, or microphone data (other than the interview feature described above)</li>
+      <li>Health or fitness data</li>
+      <li>Browsing history</li>
+      <li>Device identifiers like IDFA/GAID (advertising IDs)</li>
+    </ul>
+    <p><strong>No account or sign-up is required</strong> to use Preptile.</p>
+
+    <!-- 3 -->
+    <h2>3. How We Use Your Data</h2>
+    <table>
+      <thead>
+        <tr><th>Data</th><th>Purpose</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Anonymous analytics</td><td>Understand which features are used, identify bugs, and improve the app</td></tr>
+        <tr><td>Interview recordings</td><td>Provide transcription and AI scoring feedback (processed and discarded)</td></tr>
+        <tr><td>Subscription status</td><td>Unlock premium features and manage access</td></tr>
+        <tr><td>Random device UUID</td><td>Distinguish unique sessions in analytics (not linked to identity)</td></tr>
+      </tbody>
+    </table>
+    <p>We do not sell, rent, or share your data with third parties for marketing or advertising purposes.</p>
+
+    <!-- 4 -->
+    <h2>4. Third-Party Services</h2>
+    <p>Preptile uses the following third-party services, each with their own privacy policies:</p>
+    <ul>
+      <li><strong><a href="https://posthog.com/privacy" target="_blank" rel="noopener">PostHog</a></strong> — Anonymous usage analytics</li>
+      <li><strong><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a></strong> — Subscription management</li>
+      <li><strong><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple App Store</a></strong> — App distribution and in-app purchases (iOS)</li>
+      <li><strong><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Play Store</a></strong> — App distribution and in-app purchases (Android)</li>
+    </ul>
+    <p>These services may collect data as described in their respective privacy policies. We encourage you to review them.</p>
+
+    <!-- 5 -->
+    <h2>5. Data Retention</h2>
+    <ul>
+      <li><strong>Analytics data (PostHog):</strong> Retained for up to 12 months, then automatically deleted.</li>
+      <li><strong>Interview recordings:</strong> Processed in real time and discarded immediately. Not stored.</li>
+      <li><strong>Subscription status:</strong> Retained by RevenueCat for the duration of your subscription plus any legally required retention period.</li>
+      <li><strong>On-device data:</strong> Stored locally until you delete the app or clear app data. We have no access to this data.</li>
+    </ul>
+
+    <!-- 6 -->
+    <h2>6. Cookies and Tracking Technologies</h2>
+    <p>Preptile is a native mobile app and <strong>does not use cookies</strong>. We do not use web-based tracking pixels or fingerprinting.</p>
+    <p>The only identifier used is a randomly generated UUID stored on your device for analytics purposes. This is not an advertising identifier and is not shared with ad networks.</p>
+
+    <!-- 7 -->
+    <h2>7. Advertising</h2>
+    <p>Preptile <strong>does not currently display any advertisements</strong>. If we introduce ads in the future, this privacy policy will be updated before any ad-related data collection begins, and you will be notified.</p>
+
+    <!-- 8 -->
+    <h2>8. Your Rights</h2>
+
+    <h3 style="color:#d4d4d8; font-size:1.05rem; margin:20px 0 10px;">For All Users</h3>
+    <p>You have the right to:</p>
+    <ul>
+      <li><strong>Access</strong> — Request information about what data we have associated with your device UUID</li>
+      <li><strong>Deletion</strong> — Request deletion of your analytics data</li>
+      <li><strong>Opt-out of analytics</strong> — Contact us to opt out of PostHog analytics collection</li>
+      <li><strong>Delete local data</strong> — Uninstall the app or clear app storage to remove all on-device data</li>
+    </ul>
+
+    <h3 style="color:#d4d4d8; font-size:1.05rem; margin:20px 0 10px;">For EU/EEA Users (GDPR)</h3>
+    <p>Under the General Data Protection Regulation (GDPR), you additionally have the right to:</p>
+    <ul>
+      <li><strong>Data portability</strong> — Receive your data in a machine-readable format</li>
+      <li><strong>Rectification</strong> — Request correction of inaccurate data</li>
+      <li><strong>Restriction</strong> — Request that we limit processing of your data</li>
+      <li><strong>Object</strong> — Object to data processing based on legitimate interests</li>
+      <li><strong>Lodge a complaint</strong> — File a complaint with your local data protection authority</li>
+    </ul>
+    <p>Our legal basis for processing anonymous analytics is <strong>legitimate interest</strong> (improving the app). For interview recording processing, the legal basis is <strong>performance of a contract</strong> (providing the service you requested).</p>
+
+    <h3 style="color:#d4d4d8; font-size:1.05rem; margin:20px 0 10px;">For California Users (CCPA)</h3>
+    <p>Under the California Consumer Privacy Act (CCPA), California residents have the right to:</p>
+    <ul>
+      <li>Know what personal information is collected and how it is used</li>
+      <li>Request deletion of personal information</li>
+      <li>Opt out of the sale of personal information — <strong>we do not sell your personal information</strong></li>
+      <li>Non-discrimination for exercising your privacy rights</li>
+    </ul>
+    <p>Since we collect only anonymous analytics with no PII, CCPA requirements are largely satisfied by design. If you still wish to exercise your rights, please contact us.</p>
+
+    <!-- 9 -->
+    <h2>9. Children's Privacy</h2>
+    <p>Preptile is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided us with personal data, please contact us and we will promptly delete it.</p>
+    <p>This complies with the Children's Online Privacy Protection Act (COPPA) and similar regulations.</p>
+
+    <!-- 10 -->
+    <h2>10. Data Security</h2>
+    <p>We take reasonable measures to protect the data we process:</p>
+    <ul>
+      <li>Interview recordings are transmitted over encrypted connections (HTTPS/TLS) and discarded after processing</li>
+      <li>Analytics data is transmitted securely to PostHog</li>
+      <li>On-device data is protected by your device's own security measures</li>
+    </ul>
+    <p>No method of transmission or storage is 100% secure. While we strive to protect your data, we cannot guarantee absolute security.</p>
+
+    <!-- 11 -->
+    <h2>11. International Data Transfers</h2>
+    <p>Anonymous analytics data may be processed in countries outside your own, including the United States (where PostHog processes data). By using Preptile, you consent to this transfer. We ensure that any data transfers comply with applicable data protection laws.</p>
+
+    <!-- 12 -->
+    <h2>12. Changes to This Policy</h2>
+    <p>We may update this privacy policy from time to time. When we do, we will update the "Effective" date at the top and, for significant changes, notify you through an in-app notice or app store update notes.</p>
+    <p>We encourage you to review this policy periodically.</p>
+
+    <!-- 13 -->
+    <h2>13. Contact Us</h2>
+    <p>If you have any questions about this privacy policy, want to exercise your data rights, or have any concerns, please contact us at:</p>
+    <div class="highlight">
+      <strong>Email:</strong> <a href="mailto:support@preptile.app">support@preptile.app</a>
+    </div>
+    <p>We aim to respond to all requests within 30 days.</p>
+
+    <footer>
+      <p>&copy; 2026 Preptile. All rights reserved.</p>
+      <p>Last updated: March 1, 2026</p>
+    </footer>
+
+  </div>
+</body>
+</html>
